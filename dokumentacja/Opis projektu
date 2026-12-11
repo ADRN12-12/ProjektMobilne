@@ -1,0 +1,11 @@
+Aplikacja do przeliczania kursów walut, gdzie użytkownik wybiera liczbę walut i
+wprowadza kwotę, a aplikacja oblicza wartość według aktualnych kursów. Kursy walut
+mogą być pobierane z publicznego API NBP. Wykorzystanie akcelerometru mogłoby
+polegać na tym, że potrząśnięcie telefonem resetuje wpisane kwoty lub losowo wybiera
+waluty. Wspiera ona również różne wersje językowe.
+- https://api.nbp.pl/
+Dodatkowo aplikacja może integrować Google Maps, aby pokazywać na mapie stolicę
+kraju wybranej waluty (np. euro – Bruksela, PLN – Warszawa).
+- https://console.cloud.google.com/google/maps-hosted/demo-api-key?hl=pl-PL
+Darmowy testowy klucz api do google maps
+Aplikacja napisana dla urządzeń z systemem Android
