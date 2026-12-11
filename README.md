@@ -1,0 +1,2 @@
+# ProjektMobilne
+Projekt aplikacji walutowej 
